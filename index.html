@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EduCore | Student Management System</title>
+
+    <!-- CSS Connection -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>🎓 EduCore</h1>
+        <p>Student Management System</p>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="container">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+
+            <h2>Menu</h2>
+
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#students">Students</a></li>
+                <li><a href="#attendance">Attendance</a></li>
+                <li><a href="#marks">Marks</a></li>
+                <li><a href="#fees">Fees</a></li>
+                <li><a href="#analytics">Analytics</a></li>
+            </ul>
+
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <!-- Dashboard -->
+            <section id="dashboard" class="card">
+
+                <h2>Welcome to EduCore 👋</h2>
+
+                <p>
+                    Manage student information,
+                    attendance, marks and fees
+                    in one place.
+                </p>
+
+            </section>
+
+            <!-- Statistics -->
+            <section class="stats">
+
+                <div class="card">
+                    <h3>Total Students</h3>
+                    <h2 id="totalStudents">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Attendance</h3>
+                    <h2 id="attendanceCount">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Average Marks</h3>
+                    <h2 id="averageMarks">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Fee Records</h3>
+                    <h2 id="feeCount">0</h2>
+                </div>
+
+            </section>
+
+            <!-- Student Management -->
+            <section id="students" class="card">
+
+                <h2>Student Management</h2>
+
+                <button onclick="showStudentForm()">
+                    + Add Student
+                </button>
+
+                <div id="studentForm" style="display:none;">
+
+                    <h3>Register Student</h3>
+
+                    <input type="number" id="studentId"
+                        placeholder="Student ID">
+
+                    <input type="text" id="studentName"
+                        placeholder="Student Name">
+
+                    <input type="text" id="department"
+                        placeholder="Department">
+
+                    <input type="email" id="email"
+                        placeholder="Email">
+
+                    <input type="text" id="phone"
+                        placeholder="Phone Number">
+
+                    <button onclick="addStudent()">
+                        Save Student
+                    </button>
+
+                </div>
+
+                <h3>Student Records</h3>
+
+                <input type="text" id="searchInput"
+                    placeholder="Search students..."
+                    oninput="searchStudents()">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Department</th>
+                            <th>Email</th>
+                            <th>Actions</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="studentTable">
+                    </tbody>
+
+                </table>
+
+            </section>
+
+            <!-- Attendance -->
+            <section id="attendance" class="card">
+
+                <h2>Attendance Management</h2>
+
+                <p>Manage and monitor student attendance.</p>
+
+                <button onclick="alert('Attendance module coming soon!')">
+                    Manage Attendance
+                </button>
+
+            </section>
+
+            <!-- Marks -->
+            <section id="marks" class="card">
+
+                <h2>Marks Management</h2>
+
+                <p>Maintain student marks and academic performance.</p>
+
+                <button onclick="alert('Marks module coming soon!')">
+                    Manage Marks
+                </button>
+
+            </section>
+
+            <!-- Fees -->
+            <section id="fees" class="card">
+
+                <h2>Fee Management</h2>
+
+                <p>Track student fee payments and records.</p>
+
+                <button onclick="alert('Fees module coming soon!')">
+                    Manage Fees
+                </button>
+
+            </section>
+
+            <!-- Analytics -->
+            <section id="analytics" class="card">
+
+                <h2>Student Analytics</h2>
+
+                <p>View student statistics and academic information.</p>
+
+            </section>
+
+        </main>
+
+    </div>
+
+    <!-- JavaScript Connection -->
+    <script src="script.js"></script>
+
+</body>
+</html>
